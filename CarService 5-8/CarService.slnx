@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CarService.Api/CarService.Api.csproj" />
+  <Project Path="CarService.DAL/CarService.DAL.csproj" />
+</Solution>
